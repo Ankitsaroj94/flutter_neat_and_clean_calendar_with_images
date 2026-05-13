@@ -1,0 +1,24 @@
+name: flutter_neat_and_clean_calendar_with_images
+description: >-
+  Simple and clean flutter calendar with ability to  slide up/down to show
+  weekly/monthly calendar. 
+version: 1.0.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_platform_widgets: ^7.0.0
+  intl: ">=0.17.0 <0.21.0"
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+platforms:
+  ios:
+  android:
+  web:
+  macos:
